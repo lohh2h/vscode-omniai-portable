@@ -1,0 +1,11 @@
+{
+  "window.restoreWindows": "all",
+  "files.hotExit": "onExitAndWindowClose",
+  "workbench.startupEditor": "none",
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "update.mode": "none",
+  "telemetry.telemetryLevel": "off",
+  "chat.disableAIFeatures": true,
+  "workbench.iconTheme": "material-icon-theme"
+}

@@ -1,0 +1,14 @@
+name: OmniAI Portable
+version: 1.0.0
+schema: v1
+models:
+  - name: OmniAI Auto (IAs Grátis)
+    provider: openai
+    model: gratis
+    apiBase: http://localhost:20127/v1
+    apiKey: 9router
+    roles:
+      - chat
+      - edit
+      - apply
+      - autocomplete

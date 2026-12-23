@@ -1,0 +1,22 @@
+{
+  "name": "omniai-status-bar",
+  "displayName": "OmniAI Status Bar",
+  "description": "Barra de status em tempo real das IAs Grátis (tokens, % e provedores ativos)",
+  "version": "1.0.0",
+  "publisher": "omniai",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "omniai.openDashboard",
+        "title": "OmniAI: Abrir Painel de IAs Grátis"
+      }
+    ]
+  }
+}
